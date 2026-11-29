@@ -1,5 +1,59 @@
 [
  {
+  "body": "GOV.UK's bird-flu situation page now records 22 confirmed HPAI cases for the 2026–27 season (21 H5N1 + 1 H5N5): 18 in England, 2 in Scotland and 1 in Northern Ireland. The latest confirmations are commercial poultry at a second and a third premises near Driffield, East Riding of Yorkshire, on 29 November 2026 (AIV 2026/39 and AIV 2026/40), after a second premises near Coningsby, Lincolnshire, on 28 November (AIV 2026/38). Our United Kingdom to United States and United States to United Kingdom bird pages now carry the updated counts.",
+  "date": "2026-11-30",
+  "pages": [
+   {
+    "label": "United Kingdom to United States — bird",
+    "url": "/from/united-kingdom/to/united-states/bird/"
+   },
+   {
+    "label": "United States to United Kingdom — bird",
+    "url": "/from/united-states/to/united-kingdom/bird/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "GOV.UK — Bird flu (avian influenza): latest situation in England",
+    "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england"
+   }
+  ],
+  "title": "UK bird flu: 22 confirmed cases for the 2026–27 season"
+ },
+ {
+  "body": "New Zealand’s Ministry for Primary Industries confirmed in writing on 29 November 2026 that Bengal cats are eligible for import with no pedigree documents: they are not treated as a ‘new organism’ in New Zealand, and owners just state that the cat is a Bengal on the import permit application. The former five-generation pedigree requirement is gone. Our United States, United Kingdom, Canada and Hong Kong to New Zealand cat pages now carry the corrected rule, credited to MPI.",
+  "date": "2026-11-29",
+  "pages": [
+   {
+    "label": "United States to New Zealand — cat",
+    "url": "/from/united-states/to/new-zealand/cat/"
+   },
+   {
+    "label": "United Kingdom to New Zealand — cat",
+    "url": "/from/united-kingdom/to/new-zealand/cat/"
+   },
+   {
+    "label": "Canada to New Zealand — cat",
+    "url": "/from/canada/to/new-zealand/cat/"
+   },
+   {
+    "label": "Hong Kong to New Zealand — cat",
+    "url": "/from/hong-kong/to/new-zealand/cat/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "MPI — Cats and dogs 2026 import health standard",
+    "url": "https://www.mpi.govt.nz/dmsdocument/71909-Cats-and-Dogs-2026-Import-Health-Standard"
+   },
+   {
+    "label": "MPI — Bringing cats and dogs to New Zealand",
+    "url": "https://www.mpi.govt.nz/bring-send-to-nz/pets-travelling-to-nz/bringing-cats-and-dogs-to-nz/"
+   }
+  ],
+  "title": "New Zealand: Bengal cats need no pedigree documents, MPI confirms in writing"
+ },
+ {
   "body": "USDA APHIS updated its United Kingdom pet-travel page on 24 November 2026. The Nobivac NXT Rabies vaccine does not meet the vaccination requirements for entry into the EU or the UK, and a pet arriving vaccinated with it is treated as non-compliant; Nobivac 1 and Nobivac 3 do meet the requirements. NXT was approved for use within the United States on 2 November 2026 — that approval does not make it valid for this route. APHIS bases its position on Regulation (EU) 2020/688, Annex VII Part I, and Regulation (EU) No 576/2013, Annex III, and its earlier note that Heathrow's Animal Reception Centre was reviewing pets due to arrive has been removed. Our US to UK dog and cat pages now carry the refreshed warning.",
   "date": "2026-11-28",
   "pages": [
