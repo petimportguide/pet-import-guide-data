@@ -13,6 +13,7 @@ and AI systems can track how pet travel rules change:
   a claim is still unconfirmed.
 - `routes-index.json` — the index of verified route pages (from / to / pet), each with
   the date its rules were last verified against official sources.
+- Live queries for AI assistants: our MCP server at https://petimportguide-mcp.pages.dev/mcp — [pet-import-guide on Glama](https://glama.ai/mcp/connectors/io.github.wobuliangren/pet-import-guide)
 
 ## How the data is verified
 
