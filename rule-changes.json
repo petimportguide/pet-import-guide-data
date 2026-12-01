@@ -883,5 +883,166 @@
   ],
   "sources": [],
   "title": "Pet Import Guide launches — and the daily watch starts"
+ },
+ {
+  "body": "The Bureau of Animal Industry's National Veterinary Quarantine Services Division confirmed in writing on 1 December 2026 that the Philippine pet export permit is valid for 10 days and cannot be extended — our United States pages previously said 5 days, which was wrong, and now say 10 days. The same reply confirmed the veterinary health certificate must be no more than 3 days old when you apply, that a complete application is issued the same day, and that no fee is charged. All six Philippines departure pages now carry the confirmed details.",
+  "date": "2026-12-01",
+  "pages": [
+   {
+    "label": "Philippines to United States — dog",
+    "url": "/from/philippines/to/united-states/dog/"
+   },
+   {
+    "label": "Philippines to United States — cat",
+    "url": "/from/philippines/to/united-states/cat/"
+   },
+   {
+    "label": "Philippines to Canada — dog",
+    "url": "/from/philippines/to/canada/dog/"
+   },
+   {
+    "label": "Philippines to Canada — cat",
+    "url": "/from/philippines/to/canada/cat/"
+   },
+   {
+    "label": "Philippines to United Kingdom — dog",
+    "url": "/from/philippines/to/united-kingdom/dog/"
+   },
+   {
+    "label": "Philippines to United Kingdom — cat",
+    "url": "/from/philippines/to/united-kingdom/cat/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "BAI — Veterinary Quarantine Stations",
+    "url": "https://www.bai.gov.ph/keyofficials"
+   }
+  ],
+  "title": "Philippines: BAI export permit is 10 days, not 5 — confirmed in writing"
+ },
+ {
+  "body": "The Animal and Plant Health Agency (APHA) confirmed in writing on 30 November 2026 that APHA itself charges no fee for export health certificates or standard export applications; the official veterinarian's examination, testing and certification charges are set by each veterinary practice. All 38 of our United Kingdom departure pages now state this, credited to APHA's written reply.",
+  "date": "2026-12-01",
+  "pages": [
+   {
+    "label": "Departures from the United Kingdom (all 38 route pages)",
+    "url": "/from/united-kingdom/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Animal and Plant Health Agency (APHA)",
+    "url": "https://www.gov.uk/government/organisations/animal-and-plant-health-agency"
+   }
+  ],
+  "title": "United Kingdom: APHA charges no fee for export health certificates — confirmed in writing"
+ },
+ {
+  "body": "German Customs (Zoll) confirmed in writing on 30 November 2026 (reference 2026112803000436) that when cats and dogs travel non-commercially with their owner, customs only checks the health documents — no fee is charged for the check. Our ten Germany arrival pages for dogs and cats now carry this, credited to Zoll's written reply.",
+  "date": "2026-12-01",
+  "pages": [
+   {
+    "label": "United States to Germany — dog",
+    "url": "/from/united-states/to/germany/dog/"
+   },
+   {
+    "label": "United States to Germany — cat",
+    "url": "/from/united-states/to/germany/cat/"
+   },
+   {
+    "label": "South Korea to Germany — dog",
+    "url": "/from/south-korea/to/germany/dog/"
+   },
+   {
+    "label": "South Korea to Germany — cat",
+    "url": "/from/south-korea/to/germany/cat/"
+   },
+   {
+    "label": "Thailand to Germany — dog",
+    "url": "/from/thailand/to/germany/dog/"
+   },
+   {
+    "label": "Thailand to Germany — cat",
+    "url": "/from/thailand/to/germany/cat/"
+   },
+   {
+    "label": "Mexico to Germany — dog",
+    "url": "/from/mexico/to/germany/dog/"
+   },
+   {
+    "label": "Mexico to Germany — cat",
+    "url": "/from/mexico/to/germany/cat/"
+   },
+   {
+    "label": "Hong Kong to Germany — dog",
+    "url": "/from/hong-kong/to/germany/dog/"
+   },
+   {
+    "label": "Hong Kong to Germany — cat",
+    "url": "/from/hong-kong/to/germany/cat/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "German Customs (Zoll)",
+    "url": "https://www.zoll.de/EN/Home/home_node.html"
+   }
+  ],
+  "title": "Germany: no customs fee for checking accompanied pets' health documents — confirmed in writing"
+ },
+ {
+  "date": "2026-12-02",
+  "body": "Japan's Ministry of Health, Labour and Welfare updated its bird-import suspension list on 1 December 2026: Delaware joins the states flagged as outbreaks under confirmation (27 November), and Wyoming moves from under confirmation to a confirmed suspension (from 11 November 2026). The US list now covers 23 states — 19 with fixed suspension dates and 4 under confirmation. Our US to Japan bird page and the full suspension list are updated to match.",
+  "pages": [
+   {
+    "label": "United States to Japan — bird",
+    "url": "/from/united-states/to/japan/bird/"
+   },
+   {
+    "label": "Japan's suspension list for US pet birds",
+    "url": "/reference/japan-pet-bird-suspension-us-states/"
+   }
+  ],
+  "title": "Japan: two US states change on the bird suspension list — Delaware added, Wyoming confirmed"
+ },
+ {
+  "date": "2026-12-02",
+  "body": "The UAE Ministry of Climate Change and Environment (MOCCAE) now publishes its pet import and release permit fees on its own pages: the import permit is AED 200 per animal (dogs and cats the same), and the release permit is AED 500 for a dog and AED 250 for a cat, payable by card. Our eight United Arab Emirates arrival pages for dogs and cats now carry these figures, replacing our earlier note that the fee schedule could not be verified.",
+  "pages": [
+   {
+    "label": "United States to United Arab Emirates — dog",
+    "url": "/from/united-states/to/united-arab-emirates/dog/"
+   },
+   {
+    "label": "United States to United Arab Emirates — cat",
+    "url": "/from/united-states/to/united-arab-emirates/cat/"
+   },
+   {
+    "label": "Nepal to United Arab Emirates — dog",
+    "url": "/from/nepal/to/united-arab-emirates/dog/"
+   },
+   {
+    "label": "Nepal to United Arab Emirates — cat",
+    "url": "/from/nepal/to/united-arab-emirates/cat/"
+   },
+   {
+    "label": "Hong Kong to United Arab Emirates — dog",
+    "url": "/from/hong-kong/to/united-arab-emirates/dog/"
+   },
+   {
+    "label": "Hong Kong to United Arab Emirates — cat",
+    "url": "/from/hong-kong/to/united-arab-emirates/cat/"
+   },
+   {
+    "label": "United Kingdom to United Arab Emirates — dog",
+    "url": "/from/united-kingdom/to/united-arab-emirates/dog/"
+   },
+   {
+    "label": "United Kingdom to United Arab Emirates — cat",
+    "url": "/from/united-kingdom/to/united-arab-emirates/cat/"
+   }
+  ],
+  "title": "UAE: MOCCAE pet permit fees now published — AED 200 import permit, AED 500/250 release"
  }
 ]
