@@ -1,5 +1,14 @@
 [
  {
+  "title": "Canada bird flu: two more infected premises in BC and Saskatchewan",
+  "date": "2026-12-04",
+  "body": "CFIA's investigations-and-orders table, as checked on 4 December 2026, lists two more infected premises (page Date modified: 3 December 2026): BC-IP287 (City of Chilliwack, British Columbia, commercial poultry, detected 3 December 2026, control zone to be determined) and SK-IP78 (Rural Municipality of Key West No. 70, Saskatchewan, non-commercial poultry, detected 2 December 2026, control zone to be determined). No new numbered primary control zone was declared and none was removed. Our Canada to US bird page already treats any Active or to-be-determined zone as restricted — birds from or transiting a restricted zone must fly direct to JFK or Miami for 30 days of federal quarantine — so check your exact location against the CFIA list before booking; no page text changes today.",
+  "source": {
+   "label": "CFIA — Investigations and orders of avian influenza in domestic birds",
+   "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/latest-bird-flu-situation/investigations-and-orders?wbdisable=true"
+  }
+ },
+ {
   "title": "Japan: two more microchip number ranges not accepted for now",
   "date": "2026-12-03",
   "body": "Japan's Animal Quarantine Service added a notice on 2 December 2026 to its dog and cat import page for non-designated regions: microchips starting with 9002399 (first 7 digits) or 900239000 (first 9 digits) are under validity review and are not currently accepted as identification measures. The older notice remains in force for chips starting with 900202 (since 7 April 2023). Our Japan arrival pages do not currently list chip-number prefixes, so no page text changes; owners should check the chip number before booking.",
@@ -11,7 +20,7 @@
  {
   "title": "Canada bird-flu zones: two new zones listed in BC and Saskatchewan",
   "date": "2026-12-03",
-  "body": "CFIA's investigations-and-orders table, as checked on 3 December 2026, lists two new primary control zones (page Date modified: 2 December 2026): BC-IP286 (Thompson-Nicola Regional District, British Columbia, non-commercial poultry, order dated 1 December 2026, zone status to be determined) and SK-IP77 (Rural Municipality of Leroy No. 339, Saskatchewan, non-commercial non-poultry, order dated 24 November 2026). No zones were removed. Our Canada to US bird page already routes birds from or transiting a restricted zone through 30-day quarantine, so no page text changes.",
+  "body": "CFIA's investigations-and-orders table, as checked on 3 December 2026, lists two new primary control zones (page Date modified: 2 December 2026): BC-IP286 (Thompson-Nicola Regional District, British Columbia, non-commercial poultry, listed 1 December 2026, zone status to be determined) and SK-IP77 (Rural Municipality of Leroy No. 339, Saskatchewan, non-commercial non-poultry, listed 1 December 2026, no control zone declared yet). No zones were removed. Our Canada to US bird page already routes birds from or transiting a restricted zone through 30-day quarantine, The Canada to US bird page now lists both new zones at the top of its first step.",
   "source": {
    "label": "CFIA — Investigations and orders of avian influenza in domestic birds",
    "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/latest-bird-flu-situation/investigations-and-orders?wbdisable=true"
