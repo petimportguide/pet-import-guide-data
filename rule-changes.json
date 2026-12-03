@@ -1,6 +1,52 @@
 [
  {
-  "body": "CFIA's investigations-and-orders table, as checked on 3 December 2026, lists two new primary control zones (page Date modified: 2 December 2026): BC-IP286 (Thompson-Nicola Regional District, British Columbia, non-commercial poultry, order dated 1 December 2026, zone status to be determined) and SK-IP77 (Rural Municipality of Leroy No. 339, Saskatchewan, non-commercial non-poultry, order dated 24 November 2026). No zones were removed. Our Canada to US bird page already routes birds from or transiting a restricted zone through 30-day quarantine, so no page text changes. Any Active or to-be-determined zone counts as restricted for a pet bird entering the US, so check your exact location against the CFIA list before booking.",
+  "title": "Canada bird flu: two more infected premises in BC and Saskatchewan",
+  "date": "2026-12-04",
+  "body": "CFIA's investigations-and-orders table, as checked on 4 December 2026, lists two more infected premises (page Date modified: 3 December 2026): BC-IP287 (City of Chilliwack, British Columbia, commercial poultry, detected 3 December 2026, control zone to be determined) and SK-IP78 (Rural Municipality of Key West No. 70, Saskatchewan, non-commercial poultry, detected 2 December 2026, control zone to be determined). No new numbered primary control zone was declared and none was removed. Our Canada to US bird page already treats any Active or to-be-determined zone as restricted, so check your exact location against the CFIA list before booking; no page text changes today.",
+  "pages": [
+   {
+    "label": "Canada to United States — bird",
+    "url": "/from/canada/to/united-states/bird/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "CFIA — Investigations and orders of avian influenza in domestic birds",
+    "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/latest-bird-flu-situation/investigations-and-orders?wbdisable=true"
+   }
+  ]
+ },
+ {
+  "body": "Four of our Japan route pages described the 180-day waiting period loosely — as if the clock could only start once the designated laboratory's report came back, or as if courier and testing time had to be added on top of the 180 days. That was our wording error. The Animal Quarantine Service counts the 180 days from the date of blood sampling, and the shipping and testing days sit inside that period; the result must still come from a MAFF-designated laboratory at 0.5 IU/ml or higher. The China to Japan (dog and cat) and Thailand to Japan (dog and cat) pages now state this the same way as every other Japan page. What actually costs travellers time is delay before the blood draw itself.",
+  "date": "2026-12-03",
+  "pages": [
+   {
+    "label": "China to Japan — dog",
+    "url": "/from/china/to/japan/dog/"
+   },
+   {
+    "label": "China to Japan — cat",
+    "url": "/from/china/to/japan/cat/"
+   },
+   {
+    "label": "Thailand to Japan — dog",
+    "url": "/from/thailand/to/japan/dog/"
+   },
+   {
+    "label": "Thailand to Japan — cat",
+    "url": "/from/thailand/to/japan/cat/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Animal Quarantine Service (Japan) — importing dogs and cats from non-designated regions",
+    "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html"
+   }
+  ],
+  "title": "Correction: Japan's 180-day wait runs from the blood-sampling date"
+ },
+ {
+  "body": "CFIA's investigations-and-orders table, as checked on 3 December 2026, lists two new primary control zones (page Date modified: 2 December 2026): BC-IP286 (Thompson-Nicola Regional District, British Columbia, non-commercial poultry, listed 1 December 2026, zone status to be determined) and SK-IP77 (Rural Municipality of Leroy No. 339, Saskatchewan, non-commercial non-poultry, listed 1 December 2026, no control zone declared yet). No zones were removed. Our Canada to US bird page already routes birds from or transiting a restricted zone through 30-day quarantine, The Canada to US bird page now lists both new zones at the top of its first step. Any Active or to-be-determined zone counts as restricted for a pet bird entering the US, so check your exact location against the CFIA list before booking.",
   "date": "2026-12-03",
   "pages": [
    {
