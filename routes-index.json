@@ -4,14 +4,14 @@
   "from": "united-states",
   "to": "japan",
   "pet": "dog",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/japan/cat/",
   "from": "united-states",
   "to": "japan",
   "pet": "cat",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/australia/dog/",
@@ -676,14 +676,14 @@
   "from": "taiwan",
   "to": "japan",
   "pet": "dog",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/taiwan/to/japan/cat/",
   "from": "taiwan",
   "to": "japan",
   "pet": "cat",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/taiwan/to/canada/dog/",
@@ -907,7 +907,7 @@
   "from": "canada",
   "to": "united-states",
   "pet": "bird",
-  "last_verified": "2026-12-04"
+  "last_verified": "2026-12-05"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/united-kingdom/bird/",
@@ -970,7 +970,7 @@
   "from": "china",
   "to": "japan",
   "pet": "dog",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/philippines/to/united-states/dog/",
@@ -1068,7 +1068,7 @@
   "from": "china",
   "to": "japan",
   "pet": "cat",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-05"
  },
  {
   "url": "https://petimportguide.com/from/philippines/to/united-states/cat/",
@@ -1236,14 +1236,14 @@
   "from": "thailand",
   "to": "japan",
   "pet": "dog",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/thailand/to/japan/cat/",
   "from": "thailand",
   "to": "japan",
   "pet": "cat",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/thailand/to/canada/dog/",
@@ -1460,14 +1460,14 @@
   "from": "south-korea",
   "to": "japan",
   "pet": "dog",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/south-korea/to/japan/cat/",
   "from": "south-korea",
   "to": "japan",
   "pet": "cat",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/canada/dog/",
@@ -1719,7 +1719,7 @@
   "from": "italy",
   "to": "united-kingdom",
   "pet": "bird",
-  "last_verified": "2026-11-27"
+  "last_verified": "2026-12-05"
  },
  {
   "url": "https://petimportguide.com/from/canada/to/italy/dog/",
@@ -2104,28 +2104,28 @@
   "from": "hong-kong",
   "to": "japan",
   "pet": "dog",
-  "last_verified": "2026-11-27"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/hong-kong/to/japan/cat/",
   "from": "hong-kong",
   "to": "japan",
   "pet": "cat",
-  "last_verified": "2026-11-27"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/hong-kong/to/new-zealand/dog/",
   "from": "hong-kong",
   "to": "new-zealand",
   "pet": "dog",
-  "last_verified": "2026-11-27"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/hong-kong/to/new-zealand/cat/",
   "from": "hong-kong",
   "to": "new-zealand",
   "pet": "cat",
-  "last_verified": "2026-11-29"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/singapore/to/hong-kong/dog/",
@@ -2160,14 +2160,14 @@
   "from": "hong-kong",
   "to": "singapore",
   "pet": "dog",
-  "last_verified": "2026-11-27"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/hong-kong/to/singapore/cat/",
   "from": "hong-kong",
   "to": "singapore",
   "pet": "cat",
-  "last_verified": "2026-11-27"
+  "last_verified": "2026-12-04"
  },
  {
   "url": "https://petimportguide.com/from/hong-kong/to/taiwan/dog/",
@@ -2420,5 +2420,19 @@
   "to": "japan",
   "pet": "cat",
   "last_verified": "2026-12-04"
+ },
+ {
+  "url": "https://petimportguide.com/from/new-zealand/to/united-states/dog/",
+  "from": "new-zealand",
+  "to": "united-states",
+  "pet": "dog",
+  "last_verified": "2026-12-05"
+ },
+ {
+  "url": "https://petimportguide.com/from/new-zealand/to/united-states/cat/",
+  "from": "new-zealand",
+  "to": "united-states",
+  "pet": "cat",
+  "last_verified": "2026-12-05"
  }
 ]
