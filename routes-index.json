@@ -592,7 +592,7 @@
   "from": "singapore",
   "to": "australia",
   "pet": "dog",
-  "last_verified": "2026-12-04"
+  "last_verified": "2026-12-05"
  },
  {
   "url": "https://petimportguide.com/from/singapore/to/australia/cat/",
@@ -2434,5 +2434,19 @@
   "to": "united-states",
   "pet": "cat",
   "last_verified": "2026-12-05"
+ },
+ {
+  "url": "https://petimportguide.com/from/australia/to/japan/dog/",
+  "from": "australia",
+  "to": "japan",
+  "pet": "dog",
+  "last_verified": "2026-12-06"
+ },
+ {
+  "url": "https://petimportguide.com/from/australia/to/japan/cat/",
+  "from": "australia",
+  "to": "japan",
+  "pet": "cat",
+  "last_verified": "2026-12-06"
  }
 ]
