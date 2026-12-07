@@ -1,6 +1,6 @@
 # Pet Import Guide — MCP server
 
-Verified pet import rules for AI assistants: **200+ country-to-country routes**
+Verified pet import rules for AI assistants: **350 country-to-country routes**
 for dogs, cats, ferrets and pet birds, an **airline pet-policy library**, and a
 **daily-tracked rule-change feed**. Every rule is checked against two official
 government sources and carries a *last verified* date.
