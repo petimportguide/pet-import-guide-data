@@ -1,8 +1,17 @@
 [
  {
+  "title": "England bird flu: Pocklington protection zone ends — no new cases, UK total stays at 25",
+  "date": "2026-12-10",
+  "body": "GOV.UK's bird-flu situation page, last updated 10 December 2026: following completed disease-control work and surveillance, the protection zone around a premises near Pocklington, East Riding of Yorkshire (AIV 2026/25) has ended and the area now forms part of the surveillance zone. No new cases were confirmed on 10 December, so the UK 2026–27 season total stays at 25 confirmed cases (England 21, Scotland 3, Wales 0, Northern Ireland 1; H5N1 24, H5N5 1). The counts line on our United Kingdom to United States and United States to United Kingdom bird pages is unchanged, and both pages still carry the reminder to check the official APHA control-zone map for your own address before travel.",
+  "source": {
+   "label": "GOV.UK — Bird flu (avian influenza): latest situation in England",
+   "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england"
+  }
+ },
+ {
   "title": "England bird flu: two new H5N1 cases on 9 December — Essex and North Yorkshire",
   "date": "2026-12-09",
-  "body": "GOV.UK's bird-flu situation page, last updated 9 December 2026: highly pathogenic avian influenza H5N1 was confirmed in other captive birds at a premises near Little Waltham, Chelmsford, Essex (AIV2026/42; a 3 km captive bird monitoring controlled zone declared) and in poultry at a second premises near Northallerton, North Yorkshire (AIV2026/43; 3 km protection zone and 10 km surveillance zone). England's 2026–27 season total rises from 19 to 21 cases (UK total 23 to 25). A day earlier, a fourth Driffield premises was confirmed (AIV2026/41) and the Market Rasen protection zone ended. Our United Kingdom to United States and United States to United Kingdom bird pages do not state case counts, so no page text changes.",
+  "body": "GOV.UK's bird-flu situation page, last updated 9 December 2026: highly pathogenic avian influenza H5N1 was confirmed in other captive birds at a premises near Little Waltham, Chelmsford, Essex (AIV2026/42; a 3 km captive bird monitoring controlled zone declared) and in poultry at a second premises near Northallerton, North Yorkshire (AIV2026/43; 3 km protection zone and 10 km surveillance zone). England's 2026–27 season total rises from 19 to 21 cases (UK total 23 to 25). A day earlier, a fourth Driffield premises was confirmed (AIV2026/41) and the Market Rasen protection zone ended. Our United Kingdom to United States and United States to United Kingdom bird pages now carry the updated counts (England 21, UK H5N1 24, 25 confirmed cases in total).",
   "source": {
    "label": "GOV.UK — Bird flu (avian influenza): latest situation in England",
    "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england"
@@ -60,6 +69,15 @@
   "source": {
    "label": "Japan MHLW — Bird designated regions and suspensions (Japanese page)",
    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134687.html"
+  }
+ },
+ {
+  "title": "Colombia: microchip now mandatory for dogs and cats of all ages — canine coronavirus vaccine dropped",
+  "date": "2026-12-01",
+  "body": "Colombia's Instituto Colombiano Agropecuario (ICA) issued Resolution 23102 on 25 November 2026, announced 1 December: a 15-digit ISO microchip is now mandatory for dogs and cats of all ages entering Colombia — previously only pets under one year had to be chipped — and the canine coronavirus vaccination requirement is removed. For exit, pets must carry a 15-digit FDX-B or HDX microchip, and private vets who file the exit inspection request (PRE-CIS) must complete an ICA course-workshop every two years. The resolution keeps the ban on Staffordshire-type breeds and their crosses, and repeals Resolution 100164 of 2021. We have no Colombia route pages yet; this change is recorded as the build specification for United States to Colombia dog and cat pages.",
+  "source": {
+   "label": "ICA — Viajar con su mascota: microchip obligatorio para perros y gatos de todas las edades",
+   "url": "https://www.ica.gov.co/noticias/ica-requisitos-viaje-mascotas-perros-gatos"
   }
  },
  {
