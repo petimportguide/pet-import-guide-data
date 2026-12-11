@@ -1,5 +1,43 @@
 [
  {
+  "title": "England: bird flu cases rise to 23, UK total 27",
+  "date": "2026-12-11",
+  "body": "H5N1 was confirmed at two new premises in England on 11 December 2026 — a fifth near Driffield (AIV2026/44) and one near Billinghay (AIV2026/45) — each with a 3km protection zone and a 10km surveillance zone. The Garstang protection zone has ended (now part of the surveillance zone) and the Brigg surveillance zone has been revoked. England now has 23 confirmed H5N1 cases this season; the UK total is 27 (26 H5N1 and 1 H5N5). The two bird route pages now carry the 11 December counts.",
+  "pages": [
+   {
+    "label": "Pet bird: United Kingdom → United States",
+    "url": "/from/united-kingdom/to/united-states/bird/"
+   },
+   {
+    "label": "Pet bird: United States → United Kingdom",
+    "url": "/from/united-states/to/united-kingdom/bird/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "GOV.UK — Bird flu (avian influenza): latest situation in England",
+    "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england"
+   }
+  ]
+ },
+ {
+  "body": "Japan's Animal Quarantine Service (AQS) lifted the suspension of import quarantine procedures for dogs and cats exported from Kyrgyzstan on 11 December 2026; the suspension had been in force since 12 June 2026. Dogs and cats from Kyrgyzstan now follow the normal non-designated-region process again. AQS published the notice only in Japanese — it does not appear on its English pages. The Japan hub now carries the update.",
+  "date": "2026-12-11",
+  "pages": [
+   {
+    "label": "Pet import hub: Japan",
+    "url": "/to/japan/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "AQS (MAFF) — Import of dogs and cats from non-designated regions (Japanese)",
+    "url": "https://www.maff.go.jp/aqs/animal/dog/import-other.html"
+   }
+  ],
+  "title": "Japan: Kyrgyzstan dog and cat import suspension lifted"
+ },
+ {
   "body": "Nepal's Animal Quarantine Office in Kathmandu replied on 10 December 2026, answering five questions we had sent on 28 November. Tattoos are not accepted as a substitute for the ISO microchip. The 21-day rabies figure is the time for an adequate immune response, not a waiting period prescribed in the Animal Health and Livestock Services Rules, 2056 — and it applies when a new vaccination is given after the previous one expired; a still-valid multi-year vaccine needs no fresh 21-day wait. The No Objection Certificate is not a statutory requirement, but it is highly recommended, it is free, and the office asks for advance notification of arrival. No rabies antibody titer test is routinely required. And every animal is subject to quarantine inspection on arrival under Rule 6: detention only where the documents are deficient, the animal's health is in doubt, or an infectious or contagious disease is suspected, with the length following the disease risk and the incubation period for diseases not listed under Rule 6(3). Our Nepal dog and cat pages now carry all five points.",
   "date": "2026-12-10",
   "pages": [
