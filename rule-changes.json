@@ -1,5 +1,26 @@
 [
  {
+  "title": "England: bird flu cases rise to 24, UK total 28",
+  "date": "2026-12-12",
+  "body": "H5N1 was confirmed at a sixth premises near Driffield (AIV2026/46) on 12 December 2026, with a 3km protection zone and a 10km surveillance zone. The Pocklington surveillance zone (AIV 2026/25) has been revoked. England now has 24 confirmed H5N1 cases this season; the UK total is 28 (27 H5N1 and 1 H5N5). The two bird route pages now carry the 12 December counts.",
+  "pages": [
+   {
+    "label": "Pet bird: United Kingdom → United States",
+    "url": "/from/united-kingdom/to/united-states/bird/"
+   },
+   {
+    "label": "Pet bird: United States → United Kingdom",
+    "url": "/from/united-states/to/united-kingdom/bird/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "GOV.UK — Bird flu (avian influenza): latest situation in England",
+    "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england"
+   }
+  ]
+ },
+ {
   "title": "England: bird flu cases rise to 23, UK total 27",
   "date": "2026-12-11",
   "body": "H5N1 was confirmed at two new premises in England on 11 December 2026 — a fifth near Driffield (AIV2026/44) and one near Billinghay (AIV2026/45) — each with a 3km protection zone and a 10km surveillance zone. The Garstang protection zone has ended (now part of the surveillance zone) and the Brigg surveillance zone has been revoked. England now has 23 confirmed H5N1 cases this season; the UK total is 27 (26 H5N1 and 1 H5N5). The two bird route pages now carry the 11 December counts.",
