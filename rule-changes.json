@@ -1,5 +1,22 @@
 [
  {
+  "title": "Bird-flu restriction zones: Fermanagh added, San Francisco zone removed",
+  "date": "2026-12-14",
+  "body": "CFIA's HPAI restriction-zone list (Date modified: 14 December 2026) now includes Fermanagh, Northern Ireland, alongside Tyrone, and no longer lists the San Francisco (Alameda, San Mateo) zone in California; Alameda (Contra Costa) remains listed separately. No route-page rule text changes: check your exact address against the official list before booking.",
+  "pages": [
+   {
+    "label": "Pet bird: Mexico → Canada",
+    "url": "/from/mexico/to/canada/bird/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "CFIA — Countries free from highly pathogenic avian influenza",
+    "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/status-disease/hpai-countries-free"
+   }
+  ]
+ },
+ {
   "title": "England: bird flu cases rise to 24, UK total 28",
   "date": "2026-12-12",
   "body": "H5N1 was confirmed at a sixth premises near Driffield (AIV2026/46) on 12 December 2026, with a 3km protection zone and a 10km surveillance zone. The Pocklington surveillance zone (AIV 2026/25) has been revoked. England now has 24 confirmed H5N1 cases this season; the UK total is 28 (27 H5N1 and 1 H5N5). The two bird route pages now carry the 12 December counts.",
