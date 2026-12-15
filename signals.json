@@ -1,11 +1,38 @@
 [
  {
-  "title": "Bird-flu restriction zones: Fermanagh added in Northern Ireland, San Francisco zone removed in California",
-  "date": "2026-12-14",
-  "body": "Canada's CFIA updated its list of highly pathogenic avian influenza restriction zones on 14 December 2026. Northern Ireland now lists Fermanagh alongside Tyrone among the regions with zones of restriction in place. In California, the San Francisco (Alameda, San Mateo) entry has been removed, although Alameda (Contra Costa) remains listed separately. A restricted zone is a 10 km circular zone around an infected premises, not the whole county or region named — if you are moving a pet bird, check your exact address against the official list before booking and again before you fly.",
+  "title": "Japan bird-import suspension list adds Pennsylvania and Louisiana — US total now 25 states",
+  "date": "2026-12-16",
+  "body": "Japan's Ministry of Health, Labour and Welfare (MHLW) designated-regions page for bird imports, checked today in Japanese, now lists Pennsylvania (bird flu outbreak, details under confirmation, 14 December 2026) and Louisiana (11 December 2026) among the US states from which pet-bird imports are suspended. The US list now stands at 25 states: 19 with fixed suspension dates and 6 flagged as outbreaks under confirmation. MHLW also added Essex (11 December) and Fermanagh (14 December) under the United Kingdom. A pet bird kept in a listed state or county cannot enter Japan until the suspension is lifted — check the MHLW list before booking.",
   "source": {
-   "label": "CFIA — Countries free from highly pathogenic avian influenza",
-   "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/status-disease/hpai-countries-free"
+   "label": "MHLW — Designated regions for bird imports and suspension list (Japanese)",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134687.html"
+  }
+ },
+ {
+  "title": "Brussels Airlines pet policy checked: cabin pets up to 8 kg, snub-nosed breeds cabin-only",
+  "date": "2026-12-15",
+  "body": "We checked Brussels Airlines' current pet rules against its official pages today: cats and small dogs fly in the cabin up to 8 kg including the bag (soft bag max 55 x 40 x 23 cm), larger cats and dogs travel in the hold in an IATA crate, pets must be over 15 weeks old (dogs to the USA at least 6 months), snub-nosed breeds are cabin-only, and pets to the United Kingdom travel as cargo. Cabin fees start at EUR 65 one-way by region. Full details on our Brussels Airlines pet policy page.",
+  "source": {
+   "label": "Brussels Airlines — Cats and small dogs in the cabin",
+   "url": "https://www.brusselsairlines.com/us/en/special-care/pets/cats-and-small-dogs-in-the-cabin"
+  }
+ },
+ {
+  "title": "ITA Airways now takes dogs and cats only; snub-nosed breeds suspended from the hold",
+  "date": "2026-12-14",
+  "body": "ITA Airways' current pet pages, checked today, limit pet transport to dogs and cats only since 1 December 2025, in both cabin and hold. Cabin limits are 12 kg including carrier on domestic flights and 8 kg on all other flights; heavier dogs and cats travel in the hold up to 75 kg — except brachycephalic (snub-nosed) breeds, for which ITA suspended hold sales on 26 October 2025. Dogs and cats must be at least 3 months old. Full details on our ITA Airways pet policy page.",
+  "source": {
+   "label": "ITA Airways — Pets in the cabin",
+   "url": "https://www.ita-airways.com/ve/en/book-and-prepare/other-requests/travelling-with-pets/pets-in-cabin"
+  }
+ },
+ {
+  "title": "CDC high-risk country list re-checked: no change (111 countries)",
+  "date": "2026-12-13",
+  "body": "Our daily check re-read the CDC list of high-risk countries for dog rabies today: all 111 countries match our reference page name for name, in the same order — no additions, no removals. Dogs that have been in a high-risk country in the past 6 months still follow the CDC's stricter entry route; dogs from low-risk or rabies-free countries use the simpler CDC Dog Import Form route.",
+  "source": {
+   "label": "CDC — High-risk countries for dog rabies",
+   "url": "https://www.cdc.gov/importation/dogs/high-risk-countries.html"
   }
  },
  {
