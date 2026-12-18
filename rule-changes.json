@@ -1,5 +1,43 @@
 [
  {
+  "title": "England bird flu total rises to 25; UK total 30 (GOV.UK, 18 December)",
+  "date": "2026-12-19",
+  "body": "GOV.UK's England bird-flu page was updated 18 December 2026 with a new H5N1 confirmation in commercial poultry near Billinghay, Lincolnshire (AIV2026/48). Season totals now read 25 confirmed cases in England and 30 across the UK (29 H5N1, 1 H5N5). Only the dated totals footnote on the two UK bird route pages changed; the zone-check guidance is unchanged.",
+  "pages": [
+   {
+    "label": "Pet bird: United Kingdom → United States",
+    "url": "/from/united-kingdom/to/united-states/bird/"
+   },
+   {
+    "label": "Pet bird: United States → United Kingdom",
+    "url": "/from/united-states/to/united-kingdom/bird/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "GOV.UK — Bird flu (avian influenza): latest situation in England",
+    "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england"
+   }
+  ]
+ },
+ {
+  "title": "Japan bird suspensions: Essex and Fermanagh confirmed, US list still 25 states",
+  "date": "2026-12-18",
+  "body": "MHLW's designated-regions page (updated 17 December 2026, Japanese; English page to the same effect) now lists Essex (since 11 December 2026) and Fermanagh (since 14 December 2026) with fixed suspension dates instead of under-confirmation flags. The US list remains 25 states (19 fixed, 6 under confirmation). No route-page rule text changes: check the MHLW list before booking a pet bird to Japan.",
+  "pages": [
+   {
+    "label": "Pet bird: United States → Japan",
+    "url": "/from/united-states/to/japan/bird/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "MHLW — Designated regions for bird imports and suspension list (Japanese)",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134687.html"
+   }
+  ]
+ },
+ {
   "title": "Bird-flu restriction zones: Fermanagh added, San Francisco zone removed",
   "date": "2026-12-14",
   "body": "CFIA's HPAI restriction-zone list (Date modified: 14 December 2026) now includes Fermanagh, Northern Ireland, alongside Tyrone, and no longer lists the San Francisco (Alameda, San Mateo) zone in California; Alameda (Contra Costa) remains listed separately. No route-page rule text changes: check your exact address against the official list before booking.",
