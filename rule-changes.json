@@ -1,5 +1,63 @@
 [
  {
+  "title": "Bird flu zones: CFIA PCZ-374/PCZ-375 active; England Dersingham surveillance zone revoked (checked 23 December)",
+  "date": "2026-12-23",
+  "body": "CFIA's investigations list (modified 22 December 2026, checked today) moves QC-IP74 (Quebec, detected 19 December) to PCZ-374 Active and SK-IP79 (Saskatchewan, detected 16 December) to PCZ-375 Active, both previously to be determined. GOV.UK's England bird flu page (updated 22 December) revokes the surveillance zone around the Dersingham, Norfolk premises (AIV 2026/26). Japan's MHLW English bird-import page now also lists Delaware (since 27 November 2026) and Maryland (since 12 November 2026) among the suspended US states, catching up with the Japanese list this site already follows, so no route-page text changes. GOV.UK also updated its approved pet-travel air routes list on 22 December, mainly private/charter operators and airports. Check your exact address against the official lists before booking.",
+  "pages": [
+   {
+    "label": "Pet bird: Canada → United States",
+    "url": "/from/canada/to/united-states/bird/"
+   },
+   {
+    "label": "Pet bird: United States → Japan",
+    "url": "/from/united-states/to/japan/bird/"
+   },
+   {
+    "label": "Pet bird: United Kingdom → United States",
+    "url": "/from/united-kingdom/to/united-states/bird/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "CFIA — Investigations and orders of avian influenza",
+    "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/latest-bird-flu-situation/investigations-and-orders"
+   },
+   {
+    "label": "GOV.UK — Bird flu: latest situation in England",
+    "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england"
+   },
+   {
+    "label": "MHLW — Designated regions for bird imports (English)",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134696.html"
+   }
+  ]
+ },
+ {
+  "title": "Canada bird flu: new Quebec investigation QC-IP74; CFIA zone list updated 21 December",
+  "date": "2026-12-22",
+  "body": "CFIA's avian influenza investigations list (modified 21 December 2026, checked today) adds QC-IP74 in Des Maskoutains Regional County Municipality, Quebec (commercial poultry, detected 19 December; primary control zone still to be determined). CFIA's HPAI restriction-zone list, also modified 21 December, adds Szabolcs-Szatmar-Bereg (Hungary), North Brabant (Netherlands) and Na h-Eileanan an Iar/Western Isles (Scotland), and no longer lists Overijssel (Netherlands) or Alameda (Contra Costa) in California. No route-page rule text changes: check your exact address against the official lists before booking.",
+  "pages": [
+   {
+    "label": "Pet bird: Canada → United States",
+    "url": "/from/canada/to/united-states/bird/"
+   },
+   {
+    "label": "Pet bird: Mexico → Canada",
+    "url": "/from/mexico/to/canada/bird/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "CFIA — Investigations and orders of avian influenza",
+    "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/latest-bird-flu-situation/investigations-and-orders"
+   },
+   {
+    "label": "CFIA — HPAI countries free / restriction zones",
+    "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/status-disease/hpai-countries-free"
+   }
+  ]
+ },
+ {
   "title": "England bird flu total rises to 25; UK total 30 (GOV.UK, 18 December)",
   "date": "2026-12-19",
   "body": "GOV.UK's England bird-flu page was updated 18 December 2026 with a new H5N1 confirmation in commercial poultry near Billinghay, Lincolnshire (AIV2026/48). Season totals now read 25 confirmed cases in England and 30 across the UK (29 H5N1, 1 H5N5). Only the dated totals footnote on the two UK bird route pages changed; the zone-check guidance is unchanged.",
