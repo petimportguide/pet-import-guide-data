@@ -1,5 +1,42 @@
 [
  {
+  "title": "Japan MHLW bird suspensions: US 21 dated + 4 under confirmation; Sweden/Hungary added; Canada PCZ-376 active (checked 24 December)",
+  "date": "2026-12-24",
+  "body": "MHLW's Japanese designated-regions table (updated 22 December 2026, checked today) keeps the US pet-bird suspension list at 25 states but moves Delaware (27 November 2026) and Maryland (12 November 2026) to fixed suspension dates; Oregon, Texas, Pennsylvania and Louisiana remain under confirmation. Our US-to-Japan bird page and the suspension reference list still show the 16 December 19-plus-6 split and are being updated. The table also adds Sweden (whole country) and Hungary's Szabolcs-Szatmár-Bereg and Borsod-Abaúj-Zemplén counties as under-confirmation suspensions dated 22 December; we have no Sweden-to-Japan or Hungary-to-Japan bird route page. CFIA's list now shows BC-IP289 (British Columbia, detected 17 December) under active PCZ-376, and GOV.UK revoked the Garstang, Lancashire surveillance zone on 23 December with England's season case total unchanged. Check your exact address against the official lists before booking.",
+  "pages": [
+   {
+    "label": "Pet bird: United States → Japan",
+    "url": "/from/united-states/to/japan/bird/"
+   },
+   {
+    "label": "Japan's suspension list for US pet birds",
+    "url": "/reference/japan-pet-bird-suspension-us-states/"
+   },
+   {
+    "label": "Pet bird: Canada → United States",
+    "url": "/from/canada/to/united-states/bird/"
+   },
+   {
+    "label": "Pet bird: United Kingdom → United States",
+    "url": "/from/united-kingdom/to/united-states/bird/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Japan MHLW — Designated regions and suspensions (Japanese)",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134687.html"
+   },
+   {
+    "label": "CFIA — Investigations and orders of avian influenza",
+    "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/latest-bird-flu-situation/investigations-and-orders"
+   },
+   {
+    "label": "GOV.UK — Bird flu: latest situation in England",
+    "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england"
+   }
+  ]
+ },
+ {
   "title": "Bird flu zones: CFIA PCZ-374/PCZ-375 active; England Dersingham surveillance zone revoked (checked 23 December)",
   "date": "2026-12-23",
   "body": "CFIA's investigations list (modified 22 December 2026, checked today) moves QC-IP74 (Quebec, detected 19 December) to PCZ-374 Active and SK-IP79 (Saskatchewan, detected 16 December) to PCZ-375 Active, both previously to be determined. GOV.UK's England bird flu page (updated 22 December) revokes the surveillance zone around the Dersingham, Norfolk premises (AIV 2026/26). Japan's MHLW English bird-import page now also lists Delaware (since 27 November 2026) and Maryland (since 12 November 2026) among the suspended US states, catching up with the Japanese list this site already follows, so no route-page text changes. GOV.UK also updated its approved pet-travel air routes list on 22 December, mainly private/charter operators and airports. Check your exact address against the official lists before booking.",
