@@ -1,5 +1,38 @@
 [
  {
+  "title": "Japan MHLW bird suspensions: North Carolina added, US now 26 states (21 dated + 5 under confirmation); Malta designated; CFIA HPAI zones updated (checked 25 December)",
+  "date": "2026-12-25",
+  "body": "MHLW's Japanese designated-regions table (updated 23 December 2026, checked today) adds North Carolina as an under-confirmation suspension dated 24 December 2026, taking the US pet-bird suspension list to 26 states: 21 with fixed dates and five under confirmation (Oregon, Texas, Pennsylvania, Louisiana, North Carolina). Our US-to-Japan bird page and the suspension reference list still show the 16 December 19-plus-6 split and are being updated. Malta is newly listed among the designated regions, without the outbreak footnote. CFIA's HPAI restriction-zone list (modified 24 December 2026) adds Croatia (Brodsko-Posavina), Germany (Saxony), South Dakota (Beadle/Spink) and Utah (Sanpete), and removes France (Pas-de-Calais) and the UK's Tyrone, Scottish Borders and Orkney.",
+  "pages": [
+   {
+    "label": "Pet bird: United States → Japan",
+    "url": "/from/united-states/to/japan/bird/"
+   },
+   {
+    "label": "Japan's suspension list for US pet birds",
+    "url": "/reference/japan-pet-bird-suspension-us-states/"
+   },
+   {
+    "label": "Pet bird: Canada → United States",
+    "url": "/from/canada/to/united-states/bird/"
+   },
+   {
+    "label": "Pet bird: United Kingdom → United States",
+    "url": "/from/united-kingdom/to/united-states/bird/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Japan MHLW — Designated regions and suspensions for bird imports (Japanese)",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134687.html"
+   },
+   {
+    "label": "CFIA — HPAI countries/regions with restriction zones",
+    "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/status-disease/hpai-countries-free"
+   }
+  ]
+ },
+ {
   "title": "Japan MHLW bird suspensions: US 21 dated + 4 under confirmation; Sweden/Hungary added; Canada PCZ-376 active (checked 24 December)",
   "date": "2026-12-24",
   "body": "MHLW's Japanese designated-regions table (updated 22 December 2026, checked today) keeps the US pet-bird suspension list at 25 states but moves Delaware (27 November 2026) and Maryland (12 November 2026) to fixed suspension dates; Oregon, Texas, Pennsylvania and Louisiana remain under confirmation. Our US-to-Japan bird page and the suspension reference list still show the 16 December 19-plus-6 split and are being updated. The table also adds Sweden (whole country) and Hungary's Szabolcs-Szatmár-Bereg and Borsod-Abaúj-Zemplén counties as under-confirmation suspensions dated 22 December; we have no Sweden-to-Japan or Hungary-to-Japan bird route page. CFIA's list now shows BC-IP289 (British Columbia, detected 17 December) under active PCZ-376, and GOV.UK revoked the Garstang, Lancashire surveillance zone on 23 December with England's season case total unchanged. Check your exact address against the official lists before booking.",
