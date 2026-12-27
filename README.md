@@ -1,3 +1,15 @@
+---
+license: cc-by-4.0
+language:
+  - en
+pretty_name: Pet Import Guide — pet import rule changes and verified routes
+tags:
+  - pets
+  - travel
+  - regulations
+  - open-data
+---
+
 # Pet Import Guide — open rule-change data
 
 Pet Import Guide (https://petimportguide.com) publishes pet import rules by route,
