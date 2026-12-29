@@ -1,12 +1,27 @@
 [
  {
-  "title": "Japan bird-import list updated 28 December: Indiana drops off, Texas now dated — US list 25 states (21 dated, 4 under confirmation)",
-  "date": "2026-12-29",
-  "body": "Japan's Ministry of Health, Labour and Welfare (MHLW) designated-regions and suspension table, updated 28 December 2026 and re-checked in Japanese on 29 December, now lists 25 US states for pet-bird imports: 21 with fixed suspension dates and four flagged as outbreaks under confirmation — Oregon, North Carolina, Pennsylvania and Louisiana. Indiana, previously listed with a fixed date, no longer appears on the table, and Texas has moved from under confirmation to a fixed suspension date of 19 November 2026. Our US-to-Japan bird page and suspension reference list still show the previous 26-state composition and are being updated. Separately, GOV.UK's England bird-flu page, updated 28 December, ends the protection zones around premises near Frodsham and near Leominster, with both areas becoming part of their surveillance zones; the 2026-27 season total remains 30 confirmed cases across the UK (25 in England), with the most recent confirmation on 18 December. The CDC high-risk dog rabies country page is still dated 15 April 2026. If you keep a pet bird, check your exact address against the official lists and control-zone maps before booking, because state and zone status decide whether movement and certification can proceed.",
+  "title": "England bird flu checked 30 December: Dereham protection zones ended 29 December; UK season total still 30, Japan US bird list still 25 states",
+  "date": "2026-12-30",
+  "body": "GOV.UK's England bird-flu situation page, updated 29 December 2026 and checked today, ends the protection zones around a premises near Dereham, Breckland, Norfolk (AIV 2026/28) and a second premises near Dereham (AIV 2026/33) after disease-control activities and surveillance; both areas become part of their surveillance zones. No new case is added: the 2026-27 season total remains 30 confirmed cases across the UK (25 in England, 4 in Scotland and 1 in Northern Ireland), with the most recent confirmation on 18 December. Japan's MHLW suspension table is still the 28 December update, with 25 US states listed for pet-bird imports (21 with fixed dates and four under confirmation: Oregon, Louisiana, Pennsylvania and North Carolina). The CDC high-risk dog rabies country page is still dated 15 April 2026, with no addition or removal found in today's check. If you keep a pet bird, check your exact address against the official zone map before booking — zone status decides whether movement and certification can proceed.",
   "source": {
-   "label": "Japan MHLW — Designated regions and suspensions for bird imports (Japanese)",
+   "label": "GOV.UK — Bird flu (avian influenza): latest situation in England (updated 29 December 2026); Japan MHLW designated regions and suspensions (updated 28 December 2026); CDC high-risk dog rabies countries",
+   "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england"
+  },
+  "aliases": [
+   "news-2026-12-30-1"
+  ]
+ },
+ {
+  "title": "Japan bird-import suspensions checked 29 December: Indiana removed, Texas dated — US list now 25 states (21 dated, 4 under confirmation)",
+  "date": "2026-12-29",
+  "body": "Japan's MHLW designated-regions and suspension table, updated 28 December 2026 and checked today in Japanese, lists 25 US states for pet-bird imports: 21 with fixed suspension dates and four flagged as outbreaks under confirmation (Oregon, Louisiana, Pennsylvania and North Carolina). Indiana no longer appears — MHLW removed it effective 25 December 2026 — and Texas now carries a fixed suspension date of 19 November 2026. Our US-to-Japan bird page and suspension reference list have been updated to the 25-state composition; earlier entries reporting 26 states are superseded. Separately, GOV.UK's England bird-flu page, updated 28 December, ends the protection zones around premises near Frodsham and near Leominster, with both areas becoming part of their surveillance zones; the 2026-27 season total remains 30 confirmed cases across the UK (25 in England), with the most recent confirmation on 18 December. The CDC high-risk dog rabies country page is still dated 15 April 2026. If you keep a pet bird, check your exact address against the official list before booking — state status decides whether movement and certification can proceed.",
+  "source": {
+   "label": "Japan MHLW — Designated regions and suspensions for bird imports (Japanese, updated 28 December 2026); GOV.UK England bird-flu situation; CDC high-risk dog rabies countries",
    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134687.html"
-  }
+  },
+  "aliases": [
+   "news-2026-12-29-2"
+  ]
  },
  {
   "title": "Canada bird-flu zones checked 28 December: no new detection since 19 December, several November zones now revoked",
@@ -20,11 +35,17 @@
  {
   "title": "Pet-bird flu lists checked 27 December: Japan US suspensions still 26 states, UK total still 30, no new Canada zone",
   "date": "2026-12-27",
-  "body": "We re-checked the official pet-bird avian influenza lists on 27 December 2026 and found no change since the last updates. Japan's MHLW suspension table, updated 23 December, still lists 26 US states for pet-bird imports — 21 with fixed suspension dates and five flagged as outbreaks under confirmation, including North Carolina dated 24 December. GOV.UK's England bird-flu page still has 23 December as its latest entry and the 2026-27 season total still stands at 30 confirmed cases across the UK (25 in England). Canada's CFIA investigations list still shows 19 December as the most recent detection, with primary control zones PCZ-374, PCZ-375 and PCZ-376 active. The outbreak picture is still developing: if you keep a pet bird, check your exact address against the official lists and control-zone maps before booking, because state and zone status decide whether movement and certification can proceed.",
+  "body": "We re-checked the official pet-bird avian influenza lists on 27 December 2026 and found no change since the last updates. Japan's MHLW suspension table, updated 23 December, still lists 26 US states for pet-bird imports — 21 with fixed suspension dates and five flagged as outbreaks under confirmation, including North Carolina dated 24 December. GOV.UK's England bird-flu page still has 23 December as its latest entry and the 2026-27 season total still stands at 30 confirmed cases across the UK (25 in England). Canada's CFIA investigations list still shows 19 December as the most recent detection, with primary control zones PCZ-374, PCZ-375 and PCZ-376 active. The outbreak picture is still developing: if you keep a pet bird, check your exact address against the official lists and control-zone maps before booking, because state and zone status decide whether movement and certification can proceed. [Source note added 29 December 2026: the UK figure in this entry is from GOV.UK (DEFRA), Bird flu: latest situation in England, linked below. The Japan figure in this entry is superseded by the 29 December correction: 25 states (21 dated, 4 under confirmation).]",
   "source": {
    "label": "Japan MHLW — Designated regions and suspensions for bird imports (Japanese)",
    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134687.html"
-  }
+  },
+  "sources": [
+   {
+    "label": "GOV.UK (DEFRA) — Bird flu: latest situation in England",
+    "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england"
+   }
+  ]
  },
  {
   "title": "CDC high-risk dog rabies list checked 26 December: still 111 countries and territories, page dated 15 April 2026",
