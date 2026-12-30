@@ -102,7 +102,7 @@
   "from": "united-kingdom",
   "to": "france",
   "pet": "dog",
-  "last_verified": "2026-12-01"
+  "last_verified": "2026-12-30"
  },
  {
   "url": "https://petimportguide.com/from/united-kingdom/to/france/cat/",
@@ -242,7 +242,7 @@
   "from": "france",
   "to": "united-kingdom",
   "pet": "dog",
-  "last_verified": "2026-12-04"
+  "last_verified": "2026-12-30"
  },
  {
   "url": "https://petimportguide.com/from/france/to/united-kingdom/cat/",
@@ -410,7 +410,7 @@
   "from": "australia",
   "to": "united-states",
   "pet": "dog",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-30"
  },
  {
   "url": "https://petimportguide.com/from/australia/to/united-states/cat/",
@@ -949,7 +949,7 @@
   "from": "mexico",
   "to": "united-states",
   "pet": "dog",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-30"
  },
  {
   "url": "https://petimportguide.com/from/mexico/to/united-states/cat/",
@@ -1376,14 +1376,14 @@
   "from": "united-states",
   "to": "bahamas",
   "pet": "dog",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-30"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/bahamas/cat/",
   "from": "united-states",
   "to": "bahamas",
   "pet": "cat",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-30"
  },
  {
   "url": "https://petimportguide.com/from/turkey/to/united-states/dog/",
