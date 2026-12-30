@@ -1,5 +1,71 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "England bird flu checked 31 December: Wesham protection zone ended 30 December; Canada ON-IP75 now PCZ-377, Japan US bird list still 25 states",
+  "body": "GOV.UK's England bird-flu situation page, updated 30 December 2026 and checked today, ends the protection zone around the premises near Wesham, Fylde, Lancashire (AIV2026/37) after disease-control activities and surveillance in the zone; the area that formed it becomes part of the surveillance zone. No new case is added: the 2026-27 season total remains 30 confirmed cases across the UK (25 in England, 4 in Scotland and 1 in Northern Ireland), with the most recent confirmation on 18 December. Canada's CFIA investigations table, modified 30 December, now shows the Ontario premises ON-IP75 (Township of North Dundas, detected 28 December, non-commercial poultry) under primary control zone PCZ-377, Active, where it was previously listed as to be determined. Japan's MHLW suspension table is still the 28 December update, with 25 US states listed for pet-bird imports (21 with fixed dates and four under confirmation: Oregon, Louisiana, Pennsylvania and North Carolina). The CDC high-risk dog rabies country page is still dated 15 April 2026, with no addition or removal found in today's check. If you keep a pet bird, check your exact address against the official zone map before booking — zone status decides whether movement and certification can proceed.",
+  "pages": [
+   {
+    "label": "Pet bird: United Kingdom → United States",
+    "url": "/from/united-kingdom/to/united-states/bird/"
+   },
+   {
+    "label": "Pet bird: Canada → United States",
+    "url": "/from/canada/to/united-states/bird/"
+   },
+   {
+    "label": "Japan suspension list for US pet birds — all 25 states",
+    "url": "/reference/japan-pet-bird-suspension-us-states/"
+   },
+   {
+    "label": "United States to Japan — pet bird",
+    "url": "/from/united-states/to/japan/bird/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "GOV.UK — Bird flu (avian influenza): latest situation in England (updated 30 December 2026)",
+    "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england"
+   },
+   {
+    "label": "CFIA — Investigations and orders of avian influenza in domestic birds by province (modified 30 December 2026)",
+    "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/latest-bird-flu-situation/investigations-and-orders"
+   },
+   {
+    "label": "Japan MHLW — Designated regions and suspensions for bird imports (Japanese, updated 28 December 2026)",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134687.html"
+   },
+   {
+    "label": "CDC — High-risk countries for dog rabies (page dated 15 April 2026)",
+    "url": "https://www.cdc.gov/importation/dogs/high-risk-countries.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "title": "Bahamas: permit valid six months for one entry, 24-hour arrival notice; from 1 January 2027 the US certificate is electronically signed, no APHIS endorsement on the standard route",
+  "body": "BAHFSA's December 2026 cats and dogs import conditions state the import permit is valid for a single entry within six months from the date of issue, and that the Veterinary Services Unit must be notified at least 24 hours before arrival with the expected date and time, port of entry and flight or vessel details; the pre-export clinical examination falls within 10 days before export. Correction on endorsement, which an earlier version of this entry stated too broadly: APHIS updated its Bahamas page on 22 December 2026 — from 1 January 2027 pet dogs and cats travelling from the United States must travel with the export health certificate electronically signed by a veterinarian licensed to practise in the United States, and APHIS endorsement is not required on that standard route, superseding APHIS's earlier December wording. Endorsement applies only on two special branches: animals originating from a New World screwworm-infested zone (APHIS export protocol, 29 June 2026), and dogs from high-risk rabies countries under BAHFSA's conditions, which also need a rabies antibody titre test of at least 0.5 IU/ml. Our United States to Bahamas dog and cat pages now carry that three-way split in the summary, key facts, checklist, timeline, FAQs and conflicts note.",
+  "pages": [
+   {
+    "label": "United States to Bahamas — dog",
+    "url": "/from/united-states/to/bahamas/dog/"
+   },
+   {
+    "label": "United States to Bahamas — cat",
+    "url": "/from/united-states/to/bahamas/cat/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "BAHFSA — Cats and Dogs Import Conditions (updated December 2026)",
+    "url": "https://www.bahfsabahamas.com/product-cats-and-dogs"
+   },
+   {
+    "label": "USDA APHIS — Pet Travel From the United States to Bahamas",
+    "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bahamas"
+   }
+  ]
+ },
+ {
   "title": "England bird flu checked 30 December: Dereham protection zones ended 29 December; UK season total still 30, Japan US bird list still 25 states",
   "date": "2026-12-30",
   "body": "GOV.UK's England bird-flu situation page, updated 29 December 2026 and checked today, ends the protection zones around a premises near Dereham, Breckland, Norfolk (AIV 2026/28) and a second premises near Dereham (AIV 2026/33) after disease-control activities and surveillance; both areas become part of their surveillance zones. No new case is added: the 2026-27 season total remains 30 confirmed cases across the UK (25 in England, 4 in Scotland and 1 in Northern Ireland), with the most recent confirmation on 18 December. Japan's MHLW suspension table is still the 28 December update, with 25 US states listed for pet-bird imports (21 with fixed dates and four under confirmation: Oregon, Louisiana, Pennsylvania and North Carolina). The CDC high-risk dog rabies country page is still dated 15 April 2026, with no addition or removal found in today's check. If you keep a pet bird, check your exact address against the official zone map before booking — zone status decides whether movement and certification can proceed.",
