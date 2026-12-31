@@ -30,8 +30,8 @@ and AI systems can track how pet travel rules change:
 ## Current snapshot and record counts
 
 <!-- counts:start -->
-As of 2026-12-31: **350 verified routes** in `routes-index.json`,
-66 rule changes in `rule-changes.json`, 57 watched signals in `signals.json`.
+As of 2027-01-01: **352 verified routes** in `routes-index.json`,
+66 rule changes in `rule-changes.json`, 58 watched signals in `signals.json`.
 <!-- counts:end -->
 
 The record counts above are regenerated from the live site data on every sync;
@@ -86,4 +86,4 @@ dataset is CC BY 4.0; if you reuse this data, a link back to
 petimportguide.com is appreciated. The data is a guide, not a substitute
 for the destination authority's final confirmation.
 
-Contact: petimportguide@gmail.com
+Contact: press@petimportguide.com
