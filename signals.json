@@ -1,15 +1,24 @@
 [
  {
-  "title": "England bird flu checked 31 December: Wesham protection zone ended 30 December; Canada ON-IP75 now PCZ-377, Japan US bird list still 25 states",
-  "date": "2026-12-31",
-  "body": "GOV.UK's England bird-flu situation page, updated 30 December 2026 and checked today, ends the protection zone around the premises near Wesham, Fylde, Lancashire (AIV2026/37) after disease-control activities and surveillance in the zone; the area that formed it becomes part of the surveillance zone. No new case is added: the 2026-27 season total remains 30 confirmed cases across the UK (25 in England, 4 in Scotland and 1 in Northern Ireland), with the most recent confirmation on 18 December. Canada's CFIA investigations table, modified 30 December, now shows the Ontario premises ON-IP75 (Township of North Dundas, detected 28 December, non-commercial poultry) under primary control zone PCZ-377, Active, where it was previously listed as to be determined. Japan's MHLW suspension table is still the 28 December update, with 25 US states listed for pet-bird imports (21 with fixed dates and four under confirmation: Oregon, Louisiana, Pennsylvania and North Carolina). The CDC high-risk dog rabies country page is still dated 15 April 2026, with no addition or removal found in today's check. If you keep a pet bird, check your exact address against the official zone map before booking — zone status decides whether movement and certification can proceed.",
+  "title": "Bird flu checked 1 January: Canada Quebec premises QC-IP75 now PCZ-378; England and Japan lists unchanged",
+  "date": "2027-01-01",
+  "body": "Canada's CFIA investigations table, modified 31 December 2026 and checked today, now shows the Quebec premises QC-IP75 (Lotbinière Regional County Municipality, detected 30 December, commercial poultry) under primary control zone PCZ-378, Active, where it was previously listed as to be determined. The Ontario premises ON-IP75 remains PCZ-377, Active. GOV.UK's England bird-flu situation page and Japan's MHLW designated-regions suspension table were unchanged in today's check, and the CDC high-risk dog rabies country page is still dated 15 April 2026. If you keep a pet bird, check your exact address against the official zone map before booking — zone status decides whether movement and certification can proceed.",
   "source": {
-   "label": "GOV.UK — Bird flu (avian influenza): latest situation in England (updated 30 December 2026); CFIA — Investigations and orders of avian influenza in domestic birds by province (modified 30 December 2026); Japan MHLW designated regions and suspensions (updated 28 December 2026); CDC high-risk dog rabies countries",
-   "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england"
+   "label": "CFIA — Investigations and orders of avian influenza in domestic birds by province (modified 31 December 2026); GOV.UK — Bird flu (avian influenza): latest situation in England; Japan MHLW designated regions and suspensions; CDC high-risk dog rabies countries",
+   "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/latest-bird-flu-situation/investigations-and-orders?wbdisable=true"
   },
   "aliases": [
-   "news-2026-12-31-1"
+   "news-2027-01-01-1"
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Philippines: MC 60 titer test and Form 1 postponed — no new start date",
+  "body": "The Philippines' Bureau of Animal Industry has postponed implementation of Memorandum Circular No. 60, which would have required a rabies antibody titer result of at least 0.5 IU/ml (RNATT) and a new Form 1 with every SPSIC import-permit application for a dog or cat from 1 January 2027. The postponement, for further review, was announced in a BAI public advisory dated 26 November 2026 and notified to the WTO on 16 December 2026 (G/SPS/N/PHL/548/Add.1). No replacement start date has been announced and the change is not cancelled: until BAI sets a new date, new applications follow the current rules — microchip, the current vaccine set, SPSIC permit and endorsed health certificate — without the RNATT or Form 1. BAI's MC 60 page still shows 1 January 2027, so confirm with BAI before applying. Our US to Philippines dog and cat pages have been rewritten to separate the current rules from the postponed package.",
+  "source": {
+   "label": "WTO ePing — G/SPS/N/PHL/548/Add.1 (postponement of BAI MC No. 60)",
+   "url": "https://epingalert.org/en/Search/Index?countryIds=C608&viewData=+G%2FSPS%2FN%2FPHL%2F548%2FAdd.1"
+  }
  },
  {
   "title": "England bird flu checked 30 December: Dereham protection zones ended 29 December; UK season total still 30, Japan US bird list still 25 states",
@@ -472,7 +481,7 @@
  {
   "date": "2026-11-20",
   "title": "Philippines: rabies titer test and new Form 1 required for pet import permits from 1 January 2027",
-  "body": "The Philippines’ Bureau of Animal Industry issued Memorandum Circular No. 60 on 26 October 2026: from 1 January 2027 every SPSIC import-permit application for a dog or cat needs a rabies antibody titer result of at least 0.5 IU/ml (FAVN or RFFIT, government-accredited lab) and a new Form 1 per animal; rabies becomes the only required vaccine, and pets must be at least 18 weeks old when the permit is applied for. Permits approved on or before 31 December 2026 travel under the old rules for their 60-day validity. We have built the US to Philippines dog and cat pages on the new rules.",
+  "body": "Correction (31 December 2026): implementation of MC 60 has been postponed with no new start date — see the 31 December update. The original announcement was: The Philippines’ Bureau of Animal Industry issued Memorandum Circular No. 60 on 26 October 2026: from 1 January 2027 every SPSIC import-permit application for a dog or cat needs a rabies antibody titer result of at least 0.5 IU/ml (FAVN or RFFIT, government-accredited lab) and a new Form 1 per animal; rabies becomes the only required vaccine, and pets must be at least 18 weeks old when the permit is applied for. Permits approved on or before 31 December 2026 travel under the old rules for their 60-day validity. We have built the US to Philippines dog and cat pages on the new rules.",
   "source": {
    "label": "Philippines Bureau of Animal Industry — Bringing dogs and cats to the Philippines",
    "url": "https://www.bai.gov.ph/Stakeholders/NewPetImport"
