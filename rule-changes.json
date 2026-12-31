@@ -1,42 +1,26 @@
 [
  {
   "date": "2026-12-31",
-  "title": "England bird flu checked 31 December: Wesham protection zone ended 30 December; Canada ON-IP75 now PCZ-377, Japan US bird list still 25 states",
-  "body": "GOV.UK's England bird-flu situation page, updated 30 December 2026 and checked today, ends the protection zone around the premises near Wesham, Fylde, Lancashire (AIV2026/37) after disease-control activities and surveillance in the zone; the area that formed it becomes part of the surveillance zone. No new case is added: the 2026-27 season total remains 30 confirmed cases across the UK (25 in England, 4 in Scotland and 1 in Northern Ireland), with the most recent confirmation on 18 December. Canada's CFIA investigations table, modified 30 December, now shows the Ontario premises ON-IP75 (Township of North Dundas, detected 28 December, non-commercial poultry) under primary control zone PCZ-377, Active, where it was previously listed as to be determined. Japan's MHLW suspension table is still the 28 December update, with 25 US states listed for pet-bird imports (21 with fixed dates and four under confirmation: Oregon, Louisiana, Pennsylvania and North Carolina). The CDC high-risk dog rabies country page is still dated 15 April 2026, with no addition or removal found in today's check. If you keep a pet bird, check your exact address against the official zone map before booking — zone status decides whether movement and certification can proceed.",
+  "title": "Philippines MC 60 postponed: titer test and Form 1 not required from 1 January 2027",
+  "body": "BAI Memorandum Circular No. 60 — RNATT of at least 0.5 IU/ml and Form 1 with every SPSIC application, rabies-only vaccination, 18-week minimum age — was due on 1 January 2027 but has been postponed for further review (BAI public advisory 26 November 2026; WTO notification G/SPS/N/PHL/548/Add.1, 16 December 2026). No new date has been announced and it is not cancelled. Our US to Philippines dog and cat pages now lead with the current rules (microchip, current vaccine set, SPSIC, endorsed health certificate; no RNATT or Form 1 for new applications) and keep MC 60 as a clearly labelled postponed package. BAI's MC 60 page still shows the old date.",
   "pages": [
    {
-    "label": "Pet bird: United Kingdom → United States",
-    "url": "/from/united-kingdom/to/united-states/bird/"
+    "label": "United States to the Philippines — dog",
+    "url": "/from/united-states/to/philippines/dog/"
    },
    {
-    "label": "Pet bird: Canada → United States",
-    "url": "/from/canada/to/united-states/bird/"
-   },
-   {
-    "label": "Japan suspension list for US pet birds — all 25 states",
-    "url": "/reference/japan-pet-bird-suspension-us-states/"
-   },
-   {
-    "label": "United States to Japan — pet bird",
-    "url": "/from/united-states/to/japan/bird/"
+    "label": "United States to the Philippines — cat",
+    "url": "/from/united-states/to/philippines/cat/"
    }
   ],
   "sources": [
    {
-    "label": "GOV.UK — Bird flu (avian influenza): latest situation in England (updated 30 December 2026)",
-    "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england"
+    "label": "WTO ePing — G/SPS/N/PHL/548/Add.1",
+    "url": "https://epingalert.org/en/Search/Index?countryIds=C608&viewData=+G%2FSPS%2FN%2FPHL%2F548%2FAdd.1"
    },
    {
-    "label": "CFIA — Investigations and orders of avian influenza in domestic birds by province (modified 30 December 2026)",
-    "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/latest-bird-flu-situation/investigations-and-orders"
-   },
-   {
-    "label": "Japan MHLW — Designated regions and suspensions for bird imports (Japanese, updated 28 December 2026)",
-    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134687.html"
-   },
-   {
-    "label": "CDC — High-risk countries for dog rabies (page dated 15 April 2026)",
-    "url": "https://www.cdc.gov/importation/dogs/high-risk-countries.html"
+    "label": "Philippines Bureau of Animal Industry — Bringing dogs and cats to the Philippines (MC 60, still shows 1 January 2027)",
+    "url": "https://www.bai.gov.ph/Stakeholders/NewPetImport"
    }
   ]
  },
@@ -872,7 +856,7 @@
   "title": "UK bird flu: season count reaches 19 confirmed cases"
  },
  {
-  "body": "We have completed three details of the Bureau of Animal Industry's Memorandum Circular No. 60 (effective 1 January 2027) on our US to Philippines dog and cat pages. A pregnant dog or cat cannot be put on an SPSIC import-permit application, and a mother may travel only once 18 weeks have passed since she gave birth. A passing rabies titer (RNATT) result stays valid for the life of the pet only while rabies boosters are given on time — a booster even one day late voids the result and the vaccination-plus-titer sequence must be repeated. And a result below 0.5 IU/ml means revaccination and a repeat blood test 14 days later.",
+  "body": "Correction (31 December 2026): MC 60 implementation has been postponed with no new start date; the requirements below are not in force. Original update: We have completed three details of the Bureau of Animal Industry's Memorandum Circular No. 60 (effective 1 January 2027) on our US to Philippines dog and cat pages. A pregnant dog or cat cannot be put on an SPSIC import-permit application, and a mother may travel only once 18 weeks have passed since she gave birth. A passing rabies titer (RNATT) result stays valid for the life of the pet only while rabies boosters are given on time — a booster even one day late voids the result and the vaccination-plus-titer sequence must be repeated. And a result below 0.5 IU/ml means revaccination and a repeat blood test 14 days later.",
   "date": "2026-11-28",
   "pages": [
    {
@@ -1188,7 +1172,7 @@
   "title": "Vietnam: new pet import circular in force from 1 January 2026"
  },
  {
-  "body": "Under BAI Memorandum Circular No. 60 (26 October 2026), SPSIC applications for dogs and cats approved from 1 January 2027 must include a rabies neutralizing antibody titer result of at least 0.5 IU/ml from a government-accredited laboratory and a completed Form 1 per animal. Rabies becomes the only required vaccine and the minimum age at application is 18 weeks. We had no Philippines-inbound pages, so we built the US to Philippines dog and cat pages on the new rules rather than patching anything.",
+  "body": "Correction (31 December 2026): MC 60 implementation has been postponed with no new start date; the requirements below are not in force. Original update: Under BAI Memorandum Circular No. 60 (26 October 2026), SPSIC applications for dogs and cats approved from 1 January 2027 must include a rabies neutralizing antibody titer result of at least 0.5 IU/ml from a government-accredited laboratory and a completed Form 1 per animal. Rabies becomes the only required vaccine and the minimum age at application is 18 weeks. We had no Philippines-inbound pages, so we built the US to Philippines dog and cat pages on the new rules rather than patching anything.",
   "date": "2026-11-20",
   "pages": [
    {
