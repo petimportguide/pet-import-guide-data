@@ -11,7 +11,7 @@
   "from": "united-states",
   "to": "japan",
   "pet": "cat",
-  "last_verified": "2026-12-04"
+  "last_verified": "2026-12-31"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/australia/dog/",
@@ -102,28 +102,28 @@
   "from": "united-kingdom",
   "to": "france",
   "pet": "dog",
-  "last_verified": "2026-12-30"
+  "last_verified": "2027-01-01"
  },
  {
   "url": "https://petimportguide.com/from/united-kingdom/to/france/cat/",
   "from": "united-kingdom",
   "to": "france",
   "pet": "cat",
-  "last_verified": "2026-12-01"
+  "last_verified": "2027-01-01"
  },
  {
   "url": "https://petimportguide.com/from/united-kingdom/to/spain/dog/",
   "from": "united-kingdom",
   "to": "spain",
   "pet": "dog",
-  "last_verified": "2026-12-01"
+  "last_verified": "2027-01-01"
  },
  {
   "url": "https://petimportguide.com/from/united-kingdom/to/spain/cat/",
   "from": "united-kingdom",
   "to": "spain",
   "pet": "cat",
-  "last_verified": "2026-12-01"
+  "last_verified": "2027-01-01"
  },
  {
   "url": "https://petimportguide.com/from/united-kingdom/to/australia/dog/",
@@ -816,7 +816,7 @@
   "from": "united-states",
   "to": "united-kingdom",
   "pet": "ferret",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-31"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/germany/ferret/",
@@ -893,7 +893,7 @@
   "from": "united-kingdom",
   "to": "united-states",
   "pet": "bird",
-  "last_verified": "2026-12-19"
+  "last_verified": "2026-12-31"
  },
  {
   "url": "https://petimportguide.com/from/germany/to/united-states/bird/",
@@ -914,7 +914,7 @@
   "from": "united-states",
   "to": "united-kingdom",
   "pet": "bird",
-  "last_verified": "2026-12-19"
+  "last_verified": "2026-12-31"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/germany/bird/",
@@ -935,7 +935,7 @@
   "from": "united-states",
   "to": "japan",
   "pet": "bird",
-  "last_verified": "2026-12-29"
+  "last_verified": "2026-12-31"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/new-zealand/bird/",
@@ -1005,14 +1005,14 @@
   "from": "united-states",
   "to": "philippines",
   "pet": "dog",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-31"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/philippines/cat/",
   "from": "united-states",
   "to": "philippines",
   "pet": "cat",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-31"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/chile/dog/",
@@ -1320,14 +1320,14 @@
   "from": "united-kingdom",
   "to": "ireland",
   "pet": "dog",
-  "last_verified": "2026-12-01"
+  "last_verified": "2027-01-01"
  },
  {
   "url": "https://petimportguide.com/from/united-kingdom/to/ireland/cat/",
   "from": "united-kingdom",
   "to": "ireland",
   "pet": "cat",
-  "last_verified": "2026-12-01"
+  "last_verified": "2027-01-01"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/qatar/dog/",
@@ -1348,42 +1348,42 @@
   "from": "united-states",
   "to": "switzerland",
   "pet": "dog",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-31"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/switzerland/cat/",
   "from": "united-states",
   "to": "switzerland",
   "pet": "cat",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-31"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/cyprus/dog/",
   "from": "united-states",
   "to": "cyprus",
   "pet": "dog",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-31"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/cyprus/cat/",
   "from": "united-states",
   "to": "cyprus",
   "pet": "cat",
-  "last_verified": "2026-11-30"
+  "last_verified": "2026-12-31"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/bahamas/dog/",
   "from": "united-states",
   "to": "bahamas",
   "pet": "dog",
-  "last_verified": "2026-12-30"
+  "last_verified": "2027-01-01"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/bahamas/cat/",
   "from": "united-states",
   "to": "bahamas",
   "pet": "cat",
-  "last_verified": "2026-12-30"
+  "last_verified": "2027-01-01"
  },
  {
   "url": "https://petimportguide.com/from/turkey/to/united-states/dog/",
@@ -1901,7 +1901,7 @@
   "from": "united-states",
   "to": "mexico",
   "pet": "ferret",
-  "last_verified": "2026-11-27"
+  "last_verified": "2027-01-01"
  },
  {
   "url": "https://petimportguide.com/from/united-states/to/mexico/bird/",
@@ -1922,7 +1922,7 @@
   "from": "mexico",
   "to": "united-states",
   "pet": "ferret",
-  "last_verified": "2026-11-27"
+  "last_verified": "2027-01-01"
  },
  {
   "url": "https://petimportguide.com/from/mexico/to/canada/bird/",
@@ -2448,5 +2448,19 @@
   "to": "japan",
   "pet": "cat",
   "last_verified": "2026-12-06"
+ },
+ {
+  "url": "https://petimportguide.com/from/united-states/to/panama/dog/",
+  "from": "united-states",
+  "to": "panama",
+  "pet": "dog",
+  "last_verified": "2026-12-31"
+ },
+ {
+  "url": "https://petimportguide.com/from/united-states/to/panama/cat/",
+  "from": "united-states",
+  "to": "panama",
+  "pet": "cat",
+  "last_verified": "2026-12-31"
  }
 ]
