@@ -30,8 +30,8 @@ and AI systems can track how pet travel rules change:
 ## Current snapshot and record counts
 
 <!-- counts:start -->
-As of 2027-01-01: **352 verified routes** in `routes-index.json`,
-66 rule changes in `rule-changes.json`, 57 watched signals in `signals.json`.
+As of 2027-01-02: **352 verified routes** in `routes-index.json`,
+66 rule changes in `rule-changes.json`, 58 watched signals in `signals.json`.
 <!-- counts:end -->
 
 The record counts above are regenerated from the live site data on every sync;
